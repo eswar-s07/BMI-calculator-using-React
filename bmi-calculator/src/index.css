@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  color-scheme: light;
+}
+
+h1,
+h2,
+h3,
+p,
+label {
+  color: #1f2937;
+}
+
+input,
+select {
+  background-color: #ffffff;
+  color: #111827;
+  border: 1px solid #cbd5e1;
+}
+
+input::placeholder {
+  color: #6b7280;
+}
